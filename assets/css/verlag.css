@@ -188,6 +188,9 @@
   .flw .kb-hero-grid,.flw .kb-feature,.flw .round-opening {padding:20px 16px}
   .flw .reading-service .pinterest-sales-cover,.flw .reading-sections .pinterest-sales-cover {float:none;max-width:85px}
   .flw .text-keep {white-space:normal}
+  .art-bar {gap:4px 8px;padding:8px 10px}
+  .art-bar strong {flex:1 0 100%}
+  .art-bar button {padding-inline:.55rem}
   .flw h1,.flw h2,.flw h3 {hyphens:auto}
 }
 @media (prefers-reduced-motion:reduce) {
