@@ -83,10 +83,17 @@
   <header class="masthead">
     <div class="mast-inner">
       <a class="brand" href="/" aria-label="Farbenfrohe Lesewelt – zur Startseite"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
-      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
-      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
-        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Hauptnavigation"><a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a><a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a><a class="btn btn-ghost" href="/inklusion/">Inklusion</a></nav></div>
-      </details>
+      <button class="mast-toggle" type="button" aria-expanded="false" aria-controls="verlagsnavigation" hidden><span class="menu-lines" aria-hidden="true"></span>Menü</button>
+      <div class="mast-navigation" id="verlagsnavigation">
+        <nav class="mast-links" aria-label="Verlagsbereiche">
+          <a href="/#buecher">Bücher</a>
+          <a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a>
+          <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a>
+        </nav>
+        <nav class="mast-context" aria-label="Weitere Ziele dieser Seite">
+          <a class="btn btn-ghost" href="/inklusion/">Inklusion</a>
+        </nav>
+      </div>
     </div>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><span aria-current="page">Patrick Guttenberger</span></nav><div class="kb-intro"><h1>Patrick Guttenberger</h1><p class="lead">Kinderbuchautor und gelernter Heilerziehungspfleger.</p></div><div class="kb-body">

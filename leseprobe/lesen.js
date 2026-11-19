@@ -26,14 +26,24 @@ window.FLWReader = (() => {
       open.setAttribute('href', original);
       open.setAttribute('aria-label', label + ' vergrößern');
       const image = figure.querySelector('.sample-page-image');
-      // Die Anzeige verwendet eine kleinere Ableitung; Original und Alt-Text bleiben erhalten.
-      const fitted = original.replace('../assets/samples/', 'bilder/');
-      image.sizes = '(max-width: 560px) 94vw, (max-width: 930px) 90vw, 690px';
-      image.srcset = fitted + ' 1080w, ' + original + ' 2481w';
+      const pagePath = original.slice('../assets/samples/'.length);
+      const fitted = 'bilder/' + pagePath;
+      // Gleiche Geometrie wie .sample-shell, .reader-layout und der Innenrand der Seite.
+      image.sizes = [
+        '(max-width: 34rem) calc(100vw - 2.8rem - 2px)',
+        '(max-width: 50rem) min(43rem, calc(96vw - 2.5rem - 2px))',
+        'min(43rem, calc(92vw - 14.5rem - 2px))'
+      ].join(', ');
+      image.srcset = [
+        'bilder/384/' + pagePath + ' 384w',
+        'bilder/704/' + pagePath + ' 704w',
+        fitted + ' 1080w',
+        'bilder/1600/' + pagePath + ' 1600w'
+      ].join(', ');
       image.alt = 'Leseprobe Seite ' + number;
       image.loading = offset === 0 ? 'eager' : 'lazy';
       if (offset === 0) image.fetchPriority = 'high';
-      image.src = original;
+      image.src = fitted;
       pageList.append(figure);
     });
     const dialog = document.querySelector('.reader-dialog');
@@ -52,6 +62,7 @@ window.FLWReader = (() => {
     function setDetail(large) {
       viewport.classList.toggle('reader-detail', large);
       size.textContent = large ? 'Bild einpassen' : 'Vergrößern';
+      if (large && picture.src !== file.href) picture.src = file.href;
       viewport.scrollTo(0, 0);
     }
 
@@ -62,12 +73,13 @@ window.FLWReader = (() => {
       trigger = link;
       const figure = link.closest('figure');
       title.textContent = figure.querySelector('.reader-page-label').textContent;
-      picture.src = link.getAttribute('href');
-      picture.alt = figure.querySelector('img').alt;
+      const thumbnail = figure.querySelector('img');
+      picture.src = thumbnail.currentSrc || thumbnail.src;
+      picture.alt = thumbnail.alt;
       file.href = link.href;
       dialog.showModal();
       document.documentElement.classList.add('reader-modal-open');
-      setDetail(true);
+      setDetail(false);
       close.focus();
     });
     close.addEventListener('click', () => dialog.close());

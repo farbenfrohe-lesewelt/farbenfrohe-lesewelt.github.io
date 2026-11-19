@@ -69,6 +69,7 @@
 }
 .sample-page .sample-pages { display: grid; gap: clamp(1.75rem, 4vw, 3rem); min-width: 0; }
 .sample-page .sample-page-figure {
+  position: relative;
   margin: 0; min-width: 0; padding: 0 clamp(.65rem, 2vw, 2rem) 1.3rem;
   border: 1px solid #d7dbcd; border-radius: .35rem;
   background: #e9ede1;
@@ -85,8 +86,11 @@
   text-decoration: underline; text-underline-offset: .22em; color: var(--reader-moss);
 }
 .sample-page .reader-open { gap: .45em; }
+.sample-page .reader-open::after { content: ""; position: absolute; inset: 0; cursor: zoom-in; }
+.sample-page .sample-page-figure:has(.reader-open:focus-visible) { outline: 3px solid #754418; outline-offset: 3px; }
 .sample-page .reader-open svg { width: 1.1rem; height: 1.1rem; }
 .sample-page .reader-index-back {
+  position: relative; z-index: 1;
   display: flex; width: fit-content; margin-left: auto; padding: 0 .12rem; font-size: .94rem;
 }
 .sample-page .sample-page-image {

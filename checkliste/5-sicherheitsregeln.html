@@ -637,10 +637,15 @@
 <header class="masthead">
     <div class="mast-inner">
       <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
-      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
-      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
-        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav></div>
-      </details>
+      <button class="mast-toggle" type="button" aria-expanded="false" aria-controls="verlagsnavigation" hidden><span class="menu-lines" aria-hidden="true"></span>Menü</button>
+      <div class="mast-navigation" id="verlagsnavigation">
+        <nav class="mast-links" aria-label="Verlagsbereiche">
+          <a href="/#buecher">Bücher</a>
+          <a href="/ratgeber/">Ratgeber</a>
+          <a href="/kinderbuecher/">Kinderbücher</a>
+        </nav>
+
+      </div>
     </div>
   </header>
   <main id="content" class="sheet">

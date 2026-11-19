@@ -171,13 +171,18 @@
         <img height="363" width="648" class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
         <span class="brand-text">Farbenfrohe Lesewelt</span>
       </a>
-      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
-      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
-        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
-        <a class="btn btn-ghost" href="/checkliste/">Checkliste</a>
-        <a class="btn btn-primary" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Buch ansehen</a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
-      </details>
+      <button class="mast-toggle" type="button" aria-expanded="false" aria-controls="verlagsnavigation" hidden><span class="menu-lines" aria-hidden="true"></span>Menü</button>
+      <div class="mast-navigation" id="verlagsnavigation">
+        <nav class="mast-links" aria-label="Verlagsbereiche">
+          <a href="/#buecher">Bücher</a>
+          <a href="/ratgeber/">Ratgeber</a>
+          <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a>
+        </nav>
+        <nav class="mast-context" aria-label="Weitere Ziele dieser Seite">
+          <a class="btn btn-ghost" href="/checkliste/">Checkliste</a>
+          <a class="btn btn-primary" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Buch ansehen</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -190,6 +195,7 @@
           <p class="lead">
             Ein Baby verändert Routinen – auch für die Katze. Hier findest du ruhige, alltagstaugliche Orientierung zu den Fragen, die Eltern besonders häufig beschäftigen: Vorbereitung, Schlafplätze, erste Begegnungen, Verhalten und ein sicherer gemeinsamer Alltag.
           </p>
+          <nav class="guide-jumps" data-verlag-ui aria-label="Themen im Überblick"><a href="#fragen-blick-title">Häufige Fragen</a><a href="#themen-title">Themen</a><a href="#konkrete-fragen-title">Konkrete Situationen</a><a href="#familienplan-title">Familienplan</a></nav>
           <div class="guide-actions" aria-label="Nächste Schritte">
             <a class="btn btn-primary btn-large" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Zum Ratgeber auf Amazon</a>
             <a class="btn btn-ghost btn-large" href="/checkliste/">Kostenlose Checkliste ansehen</a>
@@ -206,7 +212,7 @@
           </div>
         </aside>
       </div>
-    </section><nav class="guide-jumps" data-verlag-ui aria-label="Themen im Überblick"><a href="#fragen-blick-title">Häufige Fragen</a><a href="#themen-title">Themen</a><a href="#konkrete-fragen-title">Konkrete Situationen</a><a href="#familienplan-title">Familienplan</a></nav>
+    </section>
 
     <section class="section" aria-labelledby="fragen-blick-title">
       <div class="container">

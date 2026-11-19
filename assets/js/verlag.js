@@ -1,25 +1,35 @@
 /* Native disclosure and direct image links also work without JavaScript. */
 (() => {
-  const menu = document.querySelector('.mast-menu');
+  const toggle = document.querySelector('.mast-toggle');
+  const header = document.querySelector('.masthead');
+  const compact = matchMedia('(max-width:820px)');
+  function menuOpen() {
+    return toggle?.getAttribute('aria-expanded') === 'true';
+  }
   function closeMenu(restoreFocus) {
-    if (!menu?.open) return;
-    menu.open = false;
-    if (restoreFocus) menu.querySelector('summary').focus();
+    if (!menuOpen()) return;
+    toggle.setAttribute('aria-expanded','false');
+    if (restoreFocus) toggle.focus();
+  }
+  if (toggle) {
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!menuOpen())));
+    compact.addEventListener('change', () => closeMenu(false));
   }
   document.addEventListener('click', event => {
-    if (menu && !menu.contains(event.target)) closeMenu(false);
-    if (menu?.contains(event.target) && event.target.closest('a')) closeMenu(false);
+    if (!menuOpen()) return;
+    if (!header.contains(event.target) || event.target.closest('a')) closeMenu(false);
   });
   document.addEventListener('focusin', event => {
-    if (menu && !menu.contains(event.target)) closeMenu(false);
+    if (menuOpen() && !header.contains(event.target)) closeMenu(false);
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menu?.open) closeMenu(true);
+    if (event.key === 'Escape' && menuOpen()) closeMenu(true);
   });
   const current = new URL(location.href);
-  document.querySelectorAll('.mast-links a, .mast-mobile a').forEach(link => {
+  document.querySelectorAll('.mast-navigation a').forEach(link => {
     const target = new URL(link.href);
-    if (target.pathname === current.pathname && !target.hash) link.setAttribute('aria-current','page');
+    if (target.origin === current.origin && target.pathname === current.pathname && !target.hash) link.setAttribute('aria-current','page');
   });
   const index = document.querySelector('.reading-index');
   if (index) {
@@ -31,7 +41,7 @@
   const dialog = document.createElement('dialog');
   dialog.className = 'art-dialog';
   dialog.setAttribute('aria-labelledby','verlag-zoom-title');
-  dialog.innerHTML = '<div class="art-bar"><strong id="verlag-zoom-title"></strong><button class="art-size" type="button" aria-pressed="false">Originalgröße</button><a class="art-original">Bilddatei öffnen</a><button class="art-close" type="button" autofocus>Schließen</button></div><div class="art-viewport" tabindex="0" role="region" aria-label="Bildansicht"><img alt=""></div>';
+  dialog.innerHTML = '<div class="art-bar"><strong id="verlag-zoom-title"></strong><button class="art-size" type="button" aria-pressed="false">Vergrößern</button><a class="art-original">Bilddatei öffnen</a><button class="art-close" type="button" autofocus>Schließen</button></div><div class="art-viewport" tabindex="0" role="region" aria-label="Bildansicht"><img alt=""></div>';
   document.body.append(dialog);
   const title = dialog.querySelector('strong');
   const original = dialog.querySelector('a');
@@ -51,6 +61,7 @@
     image.src = link.href;
     viewport.classList.remove('art-detail');
     size.setAttribute('aria-pressed','false');
+    size.textContent = 'Vergrößern';
     dialog.showModal();
     viewport.scrollTo(0,0);
     close.focus();
@@ -59,6 +70,7 @@
   size.addEventListener('click', () => {
     const enlarged = viewport.classList.toggle('art-detail');
     size.setAttribute('aria-pressed', String(enlarged));
+    size.textContent = enlarged ? 'Bild einpassen' : 'Vergrößern';
     viewport.scrollTo(0,0);
   });
   dialog.addEventListener('keydown', event => {
