@@ -7,6 +7,8 @@
   <meta name="description" content="Kostenlose PDF-Testleser-Runde für den Ratgeber Ausmisten, eine Entscheidung nach der anderen. Echte Alltagserfahrungen gesucht.">
   <link rel="canonical" href="https://farbenfrohe-lesewelt.github.io/leserunden/ausmisten/">
   <style>
+@layer seitentyp {
+
     *{box-sizing:border-box} body{margin:0;background:#fbf7f0} .reader-main{overflow-wrap:break-word} .reader-cta{min-height:48px;text-align:center} @media(max-width:480px){.reader-main{padding-top:1.5rem!important}.reader-cta{display:block}}
     .reader-main {max-width:770px; margin:0 auto; padding:3rem 1.25rem 5rem; font-family:system-ui,-apple-system,sans-serif; line-height:1.7; color:#302b25}
     .reader-main h1 {font-size:clamp(1.9rem,4vw,3rem);line-height:1.17;letter-spacing:-.03em;margin:0 0 1.2rem}
@@ -18,15 +20,30 @@
     .reader-list{padding-left:1.35rem}
     .reader-footer{padding-top:2rem;border-top:1px solid #c8bfb0;font-size:.9rem}
     .reader-main a:not(.reader-cta){text-decoration:underline;text-underline-offset:2px}
-  </style>
+
+}
+</style>
+<link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
-<body>
+<body class="flw flw-runde">
+<a data-verlag-ui class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav></div>
+      </details>
+    </div>
+  </header>
   <main class="reader-main" id="inhalt">
-    <p class="reader-eyebrow">Farbenfrohe Lesewelt Verlag · kostenlose PDF-Leserunde</p>
+    <div class="round-opening"><div><p class="reader-eyebrow">Farbenfrohe Lesewelt Verlag · kostenlose PDF-Leserunde</p>
     <h1>Ausmisten – eine Entscheidung nach der anderen.</h1>
     <p><strong>Eine Schublade. Ein Ding. Eine Entscheidung.</strong> Du möchtest etwas verändern, hast aber weder Zeit noch Lust, an einem Wochenende die ganze Wohnung auszuräumen?</p>
     <p>Wir suchen Menschen, die unseren neuen Ratgeber <cite>Ausmisten, eine Entscheidung nach der anderen</cite> im echten Alltag ausprobieren. Darin findest du 40 kleine Aufgaben – ohne Wegwerfquote, ohne Perfektionsdruck.</p>
-    <h2>So funktioniert die erste Leserunde</h2>
+    </div><img src="/assets/verlag/leserunde.webp" width="900" height="600" alt="" class="round-image"></div><div class="round-body"><h2>So funktioniert die erste Leserunde</h2>
     <ul class="reader-list">
       <li>Wir wählen bis zu <strong>zehn passende Interessierte</strong> aus.</li>
       <li>Nach Auswahl erhältst du kostenlos ein digitales PDF-Vorabexemplar.</li>
@@ -38,6 +55,6 @@
     <p class="reader-note">Eine Bewerbung dauert nur kurz und ist noch keine Platzzusage. Nach deiner Bewerbung bestätigst du deine E-Mail-Adresse. Datenschutzhinweise zur Bewerbung und gesonderte freiwillige Einwilligungen findest du direkt im Bewerbungsformular.</p>
     <p>Bitte bewirb dich über das Formular, nicht mit privaten Kontaktdaten in einem öffentlichen Kommentar.</p>
     <div class="reader-footer"><p><a href="https://farbenfrohe-lesewelt.github.io/">Verlagswebsite</a> · <a href="https://farbenfrohe-lesewelt.github.io/legal/datenschutz.html">Datenschutzhinweise</a> · <a href="https://farbenfrohe-lesewelt.github.io/legal/impressum.html">Impressum</a></p></div>
-  </main>
+  </div></main>
 </body>
 </html>

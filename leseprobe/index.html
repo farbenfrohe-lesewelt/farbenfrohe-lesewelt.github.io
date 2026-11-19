@@ -57,247 +57,27 @@
     }
   </script>
 
-  <style>
-    .sample-page{
-      background: linear-gradient(180deg, #fdfaf5 0%, #fbf7f0 100%);
-      min-height: 100vh;
-    }
-
-    .sample-shell{
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 28px 16px 110px;
-    }
-
-    .sample-intro{
-      margin: 10px 0 18px;
-    }
-
-    .sample-intro .eyebrow{
-      margin-bottom: 8px;
-    }
-
-    .sample-intro h1{
-      margin: 0 0 10px;
-      font-size: clamp(1.9rem, 3vw, 2.8rem);
-      line-height: 1.08;
-      letter-spacing: -0.02em;
-      color: #1d2430;
-    }
-
-    .sample-intro p{
-      margin: 0;
-      max-width: 760px;
-      color: #566173;
-    }
-
-    .sample-utility{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 18px 0 18px;
-    }
-
-    .sample-card{
-      background: rgba(255,255,255,.92);
-      border: 1px solid rgba(29,36,48,.10);
-      border-radius: 22px;
-      box-shadow: 0 16px 40px rgba(18,24,35,.08);
-      overflow: hidden;
-    }
-
-    .sample-pages{
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding: 12px;
-    }
-
-    .sample-page-figure{
-      margin: 0;
-      background: #fff;
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid rgba(29,36,48,.08);
-      box-shadow: 0 8px 24px rgba(18,24,35,.06);
-    }
-
-    .sample-page-image{
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .sample-fallback{
-      padding: 22px;
-    }
-
-    .sample-fallback p{
-      margin: 0 0 10px;
-    }
-
-    .sample-sticky{
-      position: fixed;
-      left: 16px;
-      right: 16px;
-      bottom: 16px;
-      z-index: 2147483000;
-    }
-
-    .sample-sticky-inner{
-      max-width: 1180px;
-      margin: 0 auto;
-      display: flex;
-      gap: 14px;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      background: rgba(255,255,255,.98);
-      border: 1px solid rgba(29,36,48,.14);
-      border-radius: 18px;
-      box-shadow: 0 18px 42px rgba(18,24,35,.16);
-      padding: 12px 14px;
-    }
-
-    .sample-sticky-copy{
-      min-width: 240px;
-      flex: 1 1 320px;
-    }
-
-    .sample-sticky-copy strong{
-      display: block;
-      color: #1d2430;
-      margin-bottom: 2px;
-      font-size: .98rem;
-    }
-
-    .sample-sticky-copy span{
-      color: #566173;
-      font-size: .93rem;
-      line-height: 1.35;
-    }
-
-    .sample-sticky-actions{
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .sample-note{
-      margin-top: 14px;
-      color: #6a7687;
-      font-size: .92rem;
-    }
-
-    .cookie-banner{
-      position: fixed;
-      left: 16px;
-      right: 16px;
-      bottom: 96px;
-      z-index: 2147483647;
-      background: rgba(255,255,255,.98);
-      border: 1px solid rgba(29,36,48,.14);
-      border-radius: 18px;
-      box-shadow: 0 18px 42px rgba(18,24,35,.16);
-      padding: 16px;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .cookie-banner[hidden]{
-      display: none !important;
-    }
-
-    .cookie-banner h3{
-      margin: 0 0 6px;
-      font-size: 1rem;
-    }
-
-    .cookie-banner p{
-      margin: 0 0 12px;
-      color: #566173;
-      font-size: .95rem;
-      line-height: 1.45;
-    }
-
-    .cookie-actions{
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .cookie-actions .btn{
-      cursor: pointer;
-    }
-
-    @media (max-width: 900px) {
-      .sample-pages{
-        gap: 12px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .sample-shell{
-        padding: 20px 12px 118px;
-      }
-
-      .sample-pages{
-        padding: 8px;
-        gap: 10px;
-      }
-
-      .sample-page-figure{
-        border-radius: 12px;
-      }
-
-      .sample-sticky{
-        left: 10px;
-        right: 10px;
-        bottom: 10px;
-      }
-
-      .sample-sticky-inner{
-        padding: 10px;
-        gap: 10px;
-      }
-
-      .sample-sticky-actions{
-        width: 100%;
-      }
-
-      .sample-sticky-actions .btn{
-        flex: 1 1 auto;
-        justify-content: center;
-        text-align: center;
-        min-width: 0;
-      }
-
-      .cookie-banner{
-        left: 10px;
-        right: 10px;
-        bottom: 92px;
-      }
-    }
-  </style>
+  <link rel="preload" as="script" href="lesen.js">
+  <link rel="stylesheet" href="lesen.css">
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body class="sample-page">
+<body class="flw flw-probe sample-page">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand" aria-label="Farbenfrohe Lesewelt">
-        <img class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
-        <span class="brand-text">Farbenfrohe Lesewelt</span>
-      </div>
-
-      <nav class="top-actions" aria-label="Aktionen">
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" id="backTopLink" href="../">Zur Buchseite</a>
         <a class="btn btn-primary" id="amazonTopLink" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">
           Direkt zu Amazon
         </a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -311,6 +91,56 @@
         </p>
       </div>
 
+      <noscript>
+        <section class="reader-static" aria-labelledby="reader-static-title">
+            <h2 id="reader-static-title">Leseproben als Bilddateien</h2>
+              <details>
+                <summary>Allgemeine Leseprobe und Presse</summary>
+                <ol>
+                  <li><a href="../assets/samples/main/01.webp">Vorschauseite 1</a></li>
+                  <li><a href="../assets/samples/main/02.webp">Vorschauseite 2</a></li>
+                  <li><a href="../assets/samples/main/03.webp">Vorschauseite 3</a></li>
+                  <li><a href="../assets/samples/main/04.webp">Vorschauseite 4</a></li>
+                  <li><a href="../assets/samples/main/05.webp">Vorschauseite 5</a></li>
+                  <li><a href="../assets/samples/main/06.webp">Vorschauseite 6</a></li>
+                  <li><a href="../assets/samples/main/07.webp">Vorschauseite 7</a></li>
+                  <li><a href="../assets/samples/main/08.webp">Vorschauseite 8</a></li>
+                  <li><a href="../assets/samples/main/09.webp">Vorschauseite 9</a></li>
+                  <li><a href="../assets/samples/main/10.webp">Vorschauseite 10</a></li>
+                  <li><a href="../assets/samples/main/11.webp">Vorschauseite 11</a></li>
+                </ol>
+                <a href="../presse/#kontakt">Pressekontakt</a>
+              </details>
+              <details>
+                <summary>Schwangerschaft</summary>
+                <ol>
+                  <li><a href="../assets/samples/schwangerschaft/01.webp">Vorschauseite 1</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/02.webp">Vorschauseite 2</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/03.webp">Vorschauseite 3</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/04.webp">Vorschauseite 4</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/05.webp">Vorschauseite 5</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/06.webp">Vorschauseite 6</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/07.webp">Vorschauseite 7</a></li>
+                  <li><a href="../assets/samples/schwangerschaft/08.webp">Vorschauseite 8</a></li>
+                </ol>
+                <a href="../schwangerschaft/">Zur Schwangerschaftsseite</a>
+              </details>
+              <details>
+                <summary>Baby</summary>
+                <ol>
+                  <li><a href="../assets/samples/baby/01.webp">Vorschauseite 1</a></li>
+                  <li><a href="../assets/samples/baby/02.webp">Vorschauseite 2</a></li>
+                  <li><a href="../assets/samples/baby/03.webp">Vorschauseite 3</a></li>
+                  <li><a href="../assets/samples/baby/04.webp">Vorschauseite 4</a></li>
+                  <li><a href="../assets/samples/baby/05.webp">Vorschauseite 5</a></li>
+                  <li><a href="../assets/samples/baby/06.webp">Vorschauseite 6</a></li>
+                  <li><a href="../assets/samples/baby/07.webp">Vorschauseite 7</a></li>
+                </ol>
+                <a href="../baby/">Zur Babyseite</a>
+              </details>
+          </section>
+      </noscript>
+
       <div class="sample-utility">
         <a class="btn btn-ghost" id="backInlineLink" href="../">Zurück zur Buchseite</a>
         <a class="btn btn-primary" id="amazonInlineLink" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">
@@ -319,10 +149,30 @@
       </div>
 
       <div class="sample-card">
-        <div class="sample-pages" id="samplePages"></div>
+        <div class="reader-layout" hidden>
+          <nav class="reader-index" id="leseprobe-index" aria-labelledby="reader-index-title" tabindex="-1">
+            <p class="reader-index-title" id="reader-index-title">Seitenübersicht</p>
+            <ol class="reader-index-pages"></ol>
+          </nav>
+          <div class="sample-pages" id="samplePages"></div>
+        </div>
+        <template id="reader-page-template">
+          <figure class="sample-page-figure" tabindex="-1">
+            <figcaption class="reader-page-tools">
+              <span class="reader-page-label"></span>
+              <a class="reader-open">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+                Vergrößern
+              </a>
+            </figcaption>
+            <img class="sample-page-image" width="2481" height="3508" decoding="async" alt="">
+            <a class="reader-index-back" href="#leseprobe-index">Zur Seitenübersicht</a>
+          </figure>
+        </template>
 
         <noscript>
           <div class="sample-fallback">
+            <strong>Interaktive Leseansicht</strong>
             <p>Für die Leseprobe wird JavaScript benötigt.</p>
             <p>Nutze bitte die Buttons oben oder unten, um zurück zur Buchseite oder direkt zu Amazon zu wechseln.</p>
           </div>
@@ -372,6 +222,19 @@
     </div>
   </footer>
 
+  <dialog class="reader-dialog" aria-labelledby="reader-dialog-title">
+    <div class="reader-dialog-bar">
+      <p class="reader-dialog-title" id="reader-dialog-title"></p>
+      <a class="reader-file">Bilddatei öffnen</a>
+      <button class="reader-size" type="button">Bild einpassen</button>
+      <button class="reader-close" type="button" autofocus>Schließen</button>
+      <p class="reader-pan-hint">Zum Lesen das Bild verschieben.</p>
+    </div>
+    <div class="reader-dialog-viewport" tabindex="0" role="region" aria-label="Vergrößerte Vorschauseite">
+      <img alt="" width="2481" height="3508">
+    </div>
+  </dialog>
+
   <div class="cookie-banner" id="cookieBanner" hidden>
     <h3>Cookies & Statistik</h3>
     <p>
@@ -385,6 +248,7 @@
     </div>
   </div>
 
+<script src="lesen.js"></script>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -534,22 +398,6 @@
       if (el) el.href = href;
     }
 
-    function renderSamplePages(pageList) {
-      const container = document.getElementById('samplePages');
-      if (!container) return;
-
-      container.innerHTML = pageList.map((src, index) => `
-        <figure class="sample-page-figure">
-          <img
-            class="sample-page-image"
-            src="${src}"
-            alt="Leseprobe Seite ${index + 1}"
-            loading="${index < 2 ? 'eager' : 'lazy'}"
-            decoding="async">
-        </figure>
-      `).join('');
-    }
-
     document.title = variant.title;
     document.querySelector('meta[name="description"]').setAttribute('content', variant.description);
     document.querySelector('meta[property="og:title"]').setAttribute('content', variant.ogTitle);
@@ -598,7 +446,21 @@
       document.querySelector('.sample-sticky-copy span').textContent = variant.stickyText;
     }
 
-    renderSamplePages(variant.pages);
+    if (window.FLWReader) {
+      window.FLWReader.render(variant.pages);
+    } else {
+      const container = document.getElementById('samplePages');
+      container.closest('.reader-layout').hidden = false;
+      document.getElementById('leseprobe-index').hidden = true;
+      variant.pages.forEach((src, index) => {
+        const image = new Image(2481, 3508);
+        image.className = 'sample-page-image';
+        image.alt = 'Leseprobe Seite ' + (index + 1);
+        image.loading = index === 0 ? 'eager' : 'lazy';
+        image.src = src;
+        container.append(image);
+      });
+    }
 
     if (variant.showConsentHint) {
       document.getElementById('analyticsHint').hidden = false;

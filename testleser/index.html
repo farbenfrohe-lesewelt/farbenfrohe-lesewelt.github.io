@@ -91,6 +91,8 @@
   </script>
 
   <style>
+@layer seitentyp {
+
     /* Keep hero CTA above the fold on mobile */
     .hero .lead { margin-bottom: 14px; }
     .hero .checklist { margin: 14px 0 16px; }
@@ -288,25 +290,28 @@
     .cookie-actions .btn{
       cursor:pointer;
     }
-  </style>
+
+}
+</style>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body>
+<body class="flw flw-einstieg">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand" aria-label="Farbenfrohe Lesewelt">
-        <img class="brand-logo" src="/assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
-        <span class="brand-text">Farbenfrohe Lesewelt</span>
-      </div>
-
-      <nav class="top-actions" aria-label="Aktionen">
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" href="#fit">Passt das zu euch?</a>
         <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFBW_rOle0AfyqNNPU63j4pDKdhzGCkIphyOtLpEPUpBy7vA/viewform?usp=header" rel="noopener nofollow" onclick="goToFormWithLead(event, this.href);">
           Testleserplatz sichern
         </a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -370,7 +375,7 @@
         <aside class="hero-card" aria-label="Buchvorschau">
           <div class="bookbox">
             <div class="bookimg">
-              <img
+              <img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" height="2560" width="1600"
                 src="/assets/cover-thumb.webp"
                 alt="Buchcover: Baby und Katze sicher zusammenführen"
                 loading="lazy"

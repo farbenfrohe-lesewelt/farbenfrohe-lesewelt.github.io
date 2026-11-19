@@ -90,13 +90,20 @@
     }
   ]
 }</script>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
-<body class="kb-page">
+<body class="flw flw-kinderbuch kb-page">
   <a class="skip" href="#content">Zum Inhalt springen</a>
-  <header class="topbar"><div class="container topbar-inner">
-    <a class="brand" href="/" aria-label="Farbenfrohe Lesewelt – zur Startseite"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
-    <nav class="top-actions" aria-label="Hauptnavigation"><a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a><a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a><a class="btn btn-ghost" href="/inklusion/">Inklusion</a></nav>
-  </div></header>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/" aria-label="Farbenfrohe Lesewelt – zur Startseite"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Hauptnavigation"><a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a><a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a><a class="btn btn-ghost" href="/inklusion/">Inklusion</a></nav></div>
+      </details>
+    </div>
+  </header>
   <main id="content">
     <div class="container kb-container">
       <nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation">

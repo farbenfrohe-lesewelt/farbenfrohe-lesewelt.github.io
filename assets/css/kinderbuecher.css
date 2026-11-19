@@ -1,3 +1,4 @@
+@layer seitentyp {
 /* Children's books: uses the existing design tokens; no fonts or dependencies. */
 .kb-page { --sticky-space:0px; }
 .kb-page .kb-container { padding-block:24px 64px; }
@@ -82,4 +83,6 @@
  .kb-resource .kb-answer-line { height:7mm; }
  .kb-resource .kb-sheet-note { font-size:10pt; padding:0; margin-block:4mm; }
  .kb-resource .kb-sheet-source { font-size:8pt; padding-top:3mm; margin:0; }
+}
+
 }

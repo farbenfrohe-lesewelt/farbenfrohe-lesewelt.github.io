@@ -62,14 +62,19 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body>
+<body class="flw flw-artikel">
   <a class="skip" href="#content">Zum Inhalt springen</a>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="/" aria-label="Zur Startseite"><img class="brand-logo" src="../../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
-      <nav class="top-actions" aria-label="Aktionen"><a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a><a class="btn btn-primary" href="/checkliste/">Checkliste</a><a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/" aria-label="Zur Startseite"><img height="363" width="648" class="brand-logo" src="../../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen"><a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a><a class="btn btn-primary" href="/checkliste/">Checkliste</a><a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -96,7 +101,7 @@
           </ul>
         </aside>
       </div>
-    </section>
+    </section><div class="reading-layout"><aside class="reading-rail"><details class="reading-index" open><summary>Auf dieser Seite</summary><nav aria-label="Sprungnavigation"><a href="#heute">Heute sichern</a><a href="#begriffe">Begriffe trennen</a><a href="#klos">Katzenklos prüfen</a><a href="#plan">24–72 Stunden</a><a href="#hilfe">Unterstützung holen</a></nav></details></aside><div class="reading-sections">
 
     <section class="section alt" aria-label="Orientierung">
       <div class="container answer-grid">
@@ -105,10 +110,7 @@
           <h2>Was hinter der Unsauberkeit stecken kann</h2>
           <p>Schmerzen, eine Erkrankung, Stress, Ressourcenprobleme oder mehrere Faktoren kommen infrage; was bei deiner Katze beteiligt ist, kann nur individuell untersucht werden. Diese Seite hilft dir, Hygiene, Beobachtung und Wohnungscheck zu ordnen.</p>
         </article>
-        <aside class="answer-toc">
-          <strong>Auf dieser Seite</strong>
-          <nav aria-label="Sprungnavigation"><a href="#heute">Heute sichern</a><a href="#begriffe">Begriffe trennen</a><a href="#klos">Katzenklos prüfen</a><a href="#plan">24–72 Stunden</a><a href="#hilfe">Unterstützung holen</a></nav>
-        </aside>
+
       </div>
     </section>
 
@@ -186,7 +188,7 @@
     <section class="section alt" aria-labelledby="buch-title">
       <div class="container">
         <div class="answer-book-bridge">
-          <img class="answer-book-cover" src="../../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="lazy">
+          <img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" height="2560" width="1600" class="answer-book-cover" src="../../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="lazy">
           <div>
             <p class="eyebrow">Mehr als die Fundstelle</p>
             <h2 id="buch-title">Die Seite löst den akuten Einstieg. Das Buch ordnet den Reparaturkasten.</h2>
@@ -220,6 +222,7 @@
         <div class="answer-actions"><a class="btn btn-primary" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Zum Praxis-Ratgeber</a><a class="btn btn-ghost" href="/checkliste/">Kostenlose Checkliste ansehen</a></div>
       </div>
     </section>
+  </div></div>
   </main>
 
   <footer class="footer">

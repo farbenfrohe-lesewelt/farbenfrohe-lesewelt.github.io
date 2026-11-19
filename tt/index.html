@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="../styles.css">
 
 <style>
+@layer seitentyp {
+
 
 /* TikTok Landing spezifisch */
 
@@ -162,14 +164,28 @@ margin:0 10px;
 text-decoration:none;
 }
 
+
+}
 </style>
 
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body>
+<body class="flw flw-kurz">
+<a data-verlag-ui class="skip" href="#content">Zum Inhalt springen</a>
+<header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav></div>
+      </details>
+    </div>
+  </header>
 
 
-<header class="hero">
+<main id="content"><header class="hero">
 
 <p class="hero-eyebrow">
 Viele Eltern googeln irgendwann:<br>
@@ -187,7 +203,7 @@ Die <strong>5 Sicherheitsregeln</strong>, die im Alltag wirklich funktionieren.
 basierend auf den häufigsten Fragen von Eltern mit Katze
 </p>
 
-<img class="hero-scene" src="../assets/baby-katze-alltag-mutter.webp" alt="Mutter, Baby und Katze in einem ruhigen Alltagsszenario">
+<img height="1024" width="1536" class="hero-scene" src="../assets/baby-katze-alltag-mutter.webp" alt="Mutter, Baby und Katze in einem ruhigen Alltagsszenario">
 
 <a class="btn-googleform"
 href="../checkliste/">
@@ -200,7 +216,7 @@ Kostenlose Checkliste holen
 Sofort verfügbar, ohne Formular
 </p>
 
-<img class="preview"
+<img height="1000" width="1000" class="preview"
 src="../assets/baby-katze-checkliste-vorschau.webp"
 alt="Vorschau der Baby Katze Checkliste">
 
@@ -264,7 +280,7 @@ Du brauchst ein paar klare Regeln, die auch funktionieren, wenn du müde bist.
 <li>✔ Mini-Routine für stressige Momente</li>
 </ul>
 
-<img class="preview"
+<img height="859" width="1294" class="preview"
 src="../assets/baby-katze-zonen-system.webp"
 alt="Diagramm zum Baby Katze Zonen-System">
 
@@ -305,7 +321,7 @@ Sofort verfügbar, ohne Formular
 
 
 
-<footer>
+</main><footer>
 
 <a href="../legal/impressum.html">Impressum</a>
 <a href="../legal/datenschutz.html">Datenschutz</a>

@@ -20,6 +20,8 @@
   <link rel="icon" type="image/png" sizes="256x256" href="../assets/favicon-256.png">
 
   <style>
+@layer seitentyp {
+
     .editorial-hero{ padding:var(--space-7) 0 var(--space-5); }
     .editorial-grid{ display:grid; grid-template-columns:minmax(0,680px) 320px; gap:var(--space-5); align-items:center; }
     .editorial-hero h1{
@@ -51,7 +53,9 @@
     .profile-links{ display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1rem; }
     @media (max-width: 860px){ .editorial-grid,.why-grid,.boundary-grid{ grid-template-columns:1fr; } .link-grid{ grid-template-columns:1fr 1fr; } }
     @media (max-width: 560px){ .editorial-hero h1{ font-size:clamp(1.9rem, 8vw, 2.35rem); } .link-grid{ grid-template-columns:1fr; } .process-list li{ grid-template-columns:1fr; } }
-  </style>
+
+}
+</style>
 
   <script type="application/ld+json">
   {
@@ -127,22 +131,26 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body>
+<body class="flw flw-redaktion">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
+  <header class="masthead">
+    <div class="mast-inner">
       <a class="brand" href="/" aria-label="Zur Startseite">
-        <img class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
+        <img height="363" width="648" class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
         <span class="brand-text">Farbenfrohe Lesewelt</span>
       </a>
-
-      <nav class="top-actions" aria-label="Aktionen">
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" href="/ratgeber/">Ratgeber</a>
         <a class="btn btn-primary" href="/presse/">Presse</a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -158,7 +166,7 @@
         </div>
 
         <aside class="editorial-panel" aria-label="Buch und Verlag">
-          <img src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="eager">
+          <img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" height="2560" width="1600" src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="eager">
           <p class="booktitle">Baby und Katze sicher zusammenführen</p>
           <p class="muted small">Andrea Blum · Farbenfrohe Lesewelt Verlag</p>
           <p><a class="btn btn-ghost btn-block" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Zum Buch auf Amazon</a></p>

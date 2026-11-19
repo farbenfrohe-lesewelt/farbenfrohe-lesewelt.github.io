@@ -20,6 +20,8 @@
   <link rel="icon" type="image/png" sizes="256x256" href="../assets/favicon-256.png">
 
   <style>
+@layer seitentyp {
+
     .guide-hero{
       padding:var(--space-7) 0 var(--space-5);
     }
@@ -104,7 +106,9 @@
         padding:var(--space-5) 0 var(--space-4);
       }
     }
-  </style>
+
+}
+</style>
 
   <script type="application/ld+json">
   {
@@ -154,22 +158,26 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body>
+<body class="flw flw-themen">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
+  <header class="masthead">
+    <div class="mast-inner">
       <a class="brand" href="/" aria-label="Zur Startseite">
-        <img class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
+        <img height="363" width="648" class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
         <span class="brand-text">Farbenfrohe Lesewelt</span>
       </a>
-
-      <nav class="top-actions" aria-label="Aktionen">
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" href="/checkliste/">Checkliste</a>
         <a class="btn btn-primary" href="https://www.amazon.de/dp/B0GTDN1458" rel="noopener nofollow">Buch ansehen</a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -190,7 +198,7 @@
 
         <aside class="hero-card" aria-label="Buch Baby und Katze sicher zusammenführen">
           <div class="bookbox">
-            <img class="bookimg" src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="eager">
+            <img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" height="2560" width="1600" class="bookimg" src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="eager">
             <div class="bookmeta">
               <p class="booktitle">Baby und Katze sicher zusammenführen</p>
               <p class="booksub">Praxis-Ratgeber von Andrea Blum · Farbenfrohe Lesewelt Verlag · <a href="/ueber-den-ratgeber/">redaktionelle Grundlage</a></p>
@@ -198,7 +206,7 @@
           </div>
         </aside>
       </div>
-    </section>
+    </section><nav class="guide-jumps" data-verlag-ui aria-label="Themen im Überblick"><a href="#fragen-blick-title">Häufige Fragen</a><a href="#themen-title">Themen</a><a href="#konkrete-fragen-title">Konkrete Situationen</a><a href="#familienplan-title">Familienplan</a></nav>
 
     <section class="section" aria-labelledby="fragen-blick-title">
       <div class="container">
@@ -358,7 +366,7 @@
                 <a class="btn btn-ghost btn-large" href="/checkliste/">Kostenlose Checkliste ansehen</a>
               </div>
             </div>
-            <img class="guide-cover" src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="lazy">
+            <img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" height="2560" width="1600" class="guide-cover" src="../assets/cover-thumb.webp" alt="Buchcover Baby und Katze sicher zusammenführen" loading="lazy">
           </div>
         </div>
       </div>

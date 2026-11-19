@@ -26,6 +26,8 @@
   <link rel="icon" type="image/png" sizes="256x256" href="../assets/favicon-256.png">
 
   <style>
+@layer seitentyp {
+
     .topic-grid{
       display:grid;
       grid-template-columns:repeat(3, minmax(0,1fr));
@@ -108,27 +110,30 @@
         grid-template-columns:1fr;
       }
     }
-  </style>
+
+}
+</style>
   <meta name="p:domain_verify" content="a274749c6a702b70280e6ed805266518"/>
   <link rel="canonical" href="https://farbenfrohe-lesewelt.github.io/pinterest/">
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body data-page-type="pinterest" data-page-name="pinterest-hauptseite">
+<body data-page-type="pinterest" data-page-name="pinterest-hauptseite" class="flw flw-themen">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand" aria-label="Farbenfrohe Lesewelt">
-        <img class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
-        <span class="brand-text">Farbenfrohe Lesewelt</span>
-      </div>
-
-      <nav class="top-actions" aria-label="Aktionen">
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61"><span class="brand-text">Farbenfrohe Lesewelt</span></a>
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" href="#themen">Themen</a>
         <a class="btn btn-primary" href="/checkliste/?src=pinterest&campaign=pinterest-hauptseite" data-preserve-params data-event="checklist_click" data-label="pinterest-hauptseite-header-checklist">
           Checkliste
         </a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 

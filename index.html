@@ -21,7 +21,7 @@
 
   <link rel="canonical" href="https://farbenfrohe-lesewelt.github.io/" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="assets/css/verlag-home.css" />
+
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon-256.png">
   <script src="assets/js/links.js"></script>
@@ -155,23 +155,29 @@
   }
 </script>
 
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
+  <link rel="stylesheet" href="assets/css/verlag-home.css" />
 </head>
 
-<body class="publisher-home">
+<body class="flw flw-programm publisher-home">
   <a class="skip" href="#content">Zum Inhalt springen</a>
-  <header class="topbar publisher-topbar">
-    <div class="container publisher-header">
+  <header class="masthead">
+    <div class="mast-inner">
       <a class="brand" href="/" aria-label="Farbenfrohe Lesewelt – zur Startseite">
         <img class="brand-logo" src="assets/kinderbuecher/flw-logo-108.webp" alt="" width="108" height="61">
         <span class="publisher-brand-name">Farbenfrohe Lesewelt</span>
       </a>
-      <nav class="publisher-nav" aria-label="Hauptnavigation">
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="publisher-nav" aria-label="Hauptnavigation">
         <a href="/" aria-current="page">Startseite</a>
         <a href="#buecher">Bücher</a>
         <a href="/leserunden/ausmisten/">Leserunden</a>
         <a href="#themen">Ratgeber &amp; Themen</a>
         <a href="#verlag">Über den Verlag</a>
-      </nav>
+      </nav></div>
+      </details>
     </div>
   </header>
   <main id="content">
@@ -186,7 +192,16 @@
             <a class="btn btn-ghost btn-large" href="/leserunden/ausmisten/">Aktuelle Leserunde</a>
           </div>
         </div>
-        <aside class="publisher-intro-note" aria-label="Unsere Buchwelten">
+        <div class="book-stage" aria-hidden="true" data-verlag-ui>
+          <div class="stage-arch"></div>
+          <img class="stage-book stage-night" src="/assets/kinderbuecher/tierische-abenteuer-640.webp" width="640" height="640" alt="">
+          <img class="stage-book stage-bear" src="/assets/kinderbuecher/mein-bruder-cover-400.webp" width="400" height="400" alt="">
+          <img class="stage-book stage-cat" src="/assets/verlag/ratgeber-cover-360.webp" width="360" height="576" alt="" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <div class="world-band"><div class="container"><aside class="publisher-intro-note" aria-label="Unsere Buchwelten">
           <p class="publisher-note-title">Für die kleinen und großen Fragen.</p>
           <ul class="publisher-world-links">
             <li><a href="#baby-katze"><svg class="publisher-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M9 21v-8h6v8"/></svg><span>Orientierung im Alltag<small>Baby &amp; Katze sicher begleiten</small></span></a></li>
@@ -194,10 +209,7 @@
             <li><a href="/kinderbuecher/"><svg class="publisher-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C8 2 4 3 2 4v15c3-1 6-1 10 2 4-3 7-3 10-2V4c-2-1-6-2-10 1Z"/><path d="M12 5v16"/></svg><span>Geschichten zum Vorlesen<small>Gemeinsam entdecken und zur Ruhe kommen</small></span></a></li>
           </ul>
           <a class="text-link" href="#verlag">Den Verlag kennenlernen</a>
-        </aside>
-      </div>
-    </section>
-
+        </aside></div></div>
     <section class="section publisher-current" id="aktuell" aria-labelledby="aktuell-title">
       <div class="container">
         <div class="publisher-current-inner">
@@ -219,7 +231,7 @@
         <p class="sublead">Vom neuen Leserundenprojekt bis zur Geschichte fürs Abendritual: Hier findest du unsere erschienenen Bücher und das, woran wir gerade arbeiten.</p>
         <div class="publisher-book-grid">
           <article class="card publisher-book">
-            <div class="publisher-cover"><img src="assets/cover-thumb.webp" alt="Buchcover: Baby und Katze sicher zusammenführen von Andrea Blum" width="400" height="640" loading="lazy" decoding="async"></div>
+            <div class="publisher-cover"><img srcset="/assets/verlag/ratgeber-cover-360.webp 360w, /assets/cover-thumb.webp 1600w" sizes="(max-width: 650px) 160px, 240px" src="assets/cover-thumb.webp" alt="Buchcover: Baby und Katze sicher zusammenführen von Andrea Blum" width="400" height="640" loading="lazy" decoding="async"></div>
             <div class="publisher-book-copy">
               <p class="publisher-status">Veröffentlicht · Ratgeber</p>
               <h3>Baby &amp; Katze sicher zusammenführen</h3>
@@ -293,9 +305,10 @@
 
     <section class="section alt" id="baby-katze" aria-labelledby="baby-katze-title">
       <div class="container">
-        <p class="eyebrow">Unsere Ratgeberwelt · Baby &amp; Katze</p>
+        <div class="family-opening"><div><p class="eyebrow">Unsere Ratgeberwelt · Baby &amp; Katze</p>
         <h2 id="baby-katze-title">Baby und Katze sicher zusammenführen</h2>
         <p class="sublead">Für Eltern, die ihr Baby schützen möchten, ohne ihre Katze aus dem Familienleben zu drängen. Ein ruhiger Ratgeber mit klaren Zonen, einfachen Standards und Wenn-Dann-Regeln für Schwangerschaft, Wochenbett und die erste gemeinsame Zeit.</p>
+        </div><img class="family-scene" src="/assets/verlag/begegnung-960.webp" srcset="/assets/verlag/begegnung-540.webp 540w, /assets/verlag/begegnung-960.webp 960w, /assets/verlag/begegnung-1440.webp 1440w" sizes="(max-width: 760px) 92vw, 440px" width="960" height="640" loading="lazy" alt="Eine Mutter hält ihr Baby auf dem Schoß und beobachtet mit ihm eine Katze auf einem Kratzpodest." data-verlag-ui></div>
         <div class="grid grid-3" id="fit">
           <article class="card"><h3>Schwangerschaft bis Kleinkind</h3><p class="muted">Räume sortieren, Gewohnheiten anpassen, Rückzug planen. Im Wochenbett helfen feste Abläufe; Greifen, Rollen und Krabbeln verändern später die Dynamik.</p></article>
           <article class="card"><h3>Zonen &amp; Alltagsstandards</h3><p class="muted">Baby-Zone, Katzen-Zone und Übergänge bewusst planen. Schlafen, Wickeln, Füttern, Besuch und Rückzug bekommen Regeln, die auch an unruhigen Tagen tragen.</p></article>
@@ -307,6 +320,7 @@
           <a class="text-link" href="ueber-den-ratgeber/">Über den Ratgeber &amp; Andrea Blum</a>
         </div>
 
+        <div class="book-sampler" data-verlag-ui><h3>Blick ins Buch</h3><div class="sample-cards"><figure><a class="zoom-link" data-zoom="Blick ins Buch · Seite 12" aria-label="Quickstart, Buchseite 12 vergrößern" href="/assets/verlag/seite-12-gross.webp"><img width="396" height="612" loading="lazy" alt="Vier Schritte für den Einstieg und ein Abschnitt mit der Überschrift „Wo finde ich was?“." src="/assets/verlag/seite-12-klein.webp"><span class="zoom-sign" aria-hidden="true">+</span></a><figcaption><small>Seite 12</small>Quickstart</figcaption></figure><figure><a class="zoom-link" data-zoom="Blick ins Buch · Seite 14" aria-label="Problem-Finder, Buchseite 14 vergrößern" href="/assets/verlag/seite-14-gross.webp"><img width="396" height="612" loading="lazy" alt="Eine Grafik verbindet fünf Situationen aus dem Familienalltag mit den Kapiteln 1 bis 5." src="/assets/verlag/seite-14-klein.webp"><span class="zoom-sign" aria-hidden="true">+</span></a><figcaption><small>Seite 14</small>Problem-Finder</figcaption></figure><figure><a class="zoom-link" data-zoom="Blick ins Buch · Seite 58" aria-label="Hände-Momente, Buchseite 58 vergrößern" href="/assets/verlag/seite-58-gross.webp"><img width="396" height="612" loading="lazy" alt="Eine bebilderte Übersicht zeigt drei Momente fürs Händewaschen im Familienalltag." src="/assets/verlag/seite-58-klein.webp"><span class="zoom-sign" aria-hidden="true">+</span></a><figcaption><small>Seite 58</small>Hände-Momente</figcaption></figure></div></div>
         <div class="publisher-topic-groups" aria-label="Artikel zu Baby und Katze">
           <div>
             <h3>Vorbereiten &amp; Ankommen</h3>

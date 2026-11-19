@@ -141,6 +141,8 @@
   </script>
 
   <style>
+@layer seitentyp {
+
     .checklist-page{
       --cream:#fffaf2;
       --paper:#fffefb;
@@ -493,25 +495,31 @@
         display:none;
       }
     }
-  </style>
+
+}
+</style>
+  <link rel="stylesheet" href="/assets/css/verlag.css">
+  <script src="/assets/js/verlag.js" defer></script>
 </head>
 
-<body class="checklist-page">
+<body class="flw flw-download checklist-page">
   <a class="skip" href="#content">Zum Inhalt springen</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
+  <header class="masthead">
+    <div class="mast-inner">
       <a class="brand" href="../" data-preserve-params aria-label="Farbenfrohe Lesewelt Startseite">
-        <img class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
+        <img height="363" width="648" class="brand-logo" src="../assets/flw-logo.webp" alt="Farbenfrohe Lesewelt" loading="eager">
         <span class="brand-text">Farbenfrohe Lesewelt</span>
       </a>
-
-      <nav class="top-actions" aria-label="Aktionen">
+      <nav class="mast-links" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav>
+      <details class="mast-menu"><summary data-verlag-ui><span class="menu-lines" aria-hidden="true"></span>Menü</summary>
+        <div class="mast-panel"><nav class="mast-mobile" aria-label="Verlagsbereiche" data-verlag-ui><a href="/#buecher">Bücher</a><a href="/ratgeber/">Ratgeber</a><a href="/kinderbuecher/">Kinderbücher</a><a href="/leserunden/ausmisten/">Leserunden</a></nav><nav class="top-actions" aria-label="Aktionen">
         <a class="btn btn-ghost" href="../" data-preserve-params>Mehr zum Ratgeber</a>
         <a class="btn btn-primary" href="../assets/downloads/checkliste-baby-katze-5-sicherheitsregeln.pdf" data-event="checklist_download" data-label="header" data-checklist-download data-placement="header" download="checkliste-baby-katze-5-sicherheitsregeln.pdf">
           Herunterladen
         </a>
-      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav>
+      <a class="btn site-books-link" href="/kinderbuecher/">Kinderbücher</a></nav></div>
+      </details>
     </div>
   </header>
 
@@ -548,11 +556,11 @@
         </div>
 
         <aside class="preview-card" aria-label="Vorschau der Checkliste">
-          <img class="checklist-preview" src="../assets/baby-katze-checkliste-vorschau.webp" alt="Vorschau der druckbaren Schnell-Checkliste für Baby und Katze" loading="lazy">
+          <img height="1000" width="1000" class="checklist-preview" src="../assets/baby-katze-checkliste-vorschau.webp" alt="Vorschau der druckbaren Schnell-Checkliste für Baby und Katze" loading="lazy">
           <p class="muted small">
             Eine druckbare Schnell-Checkliste mit Beispielen, Zonen-System und 10-Sekunden-Reset.
           </p>
-        </aside>
+        <p class="file-facts" data-verlag-ui>PDF · 3 Seiten · 1,65 MB</p></aside>
       </div>
     </section>
 
