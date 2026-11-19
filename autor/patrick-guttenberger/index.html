@@ -95,6 +95,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><span aria-current="page">Patrick Guttenberger</span></nav><div class="kb-intro"><h1>Patrick Guttenberger</h1><p class="lead">Kinderbuchautor und gelernter Heilerziehungspfleger.</p></div><div class="kb-body">
 <section><h2>Erfahrung und Anliegen</h2><p>Patrick Guttenberger hat in seinem Berufsleben Menschen mit unterschiedlichen Behinderungen und Unterstützungsbedarfen begleitet. Diese Erfahrung ist ein Hintergrund seiner Kinderbücher.</p><p>Mit seinen Geschichten möchte er Kindern früh Offenheit, Respekt und Empathie vermitteln. Menschen sollen mit ihren individuellen Stärken und Bedürfnissen ernst genommen werden. Seine Bücher möchten Kindern und Erwachsenen einen verständlichen Zugang zu Themen ermöglichen, über die manchmal zu wenig gesprochen wird.</p><p class="small muted">Grundlage dieser Kurzbiografie: Autoreninformation in der überarbeiteten Buchfassung 2026 von „Mein Bruder ist einfach besonders.“</p></section>

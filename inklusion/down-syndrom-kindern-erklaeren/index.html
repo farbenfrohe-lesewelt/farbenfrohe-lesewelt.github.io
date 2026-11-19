@@ -126,6 +126,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><a href="/inklusion/">Inklusion</a><span aria-hidden="true">›</span><span aria-current="page">Down-Syndrom Kindern erklären: verständlich und respektvoll</span></nav><div class="kb-intro"><h1>Down-Syndrom Kindern erklären: verständlich und respektvoll</h1><p class="lead">Du kannst sagen: „Down-Syndrom heißt auch Trisomie 21. Ein Mensch wird damit geboren. Es kann beeinflussen, wie er wächst und lernt. Was er gern macht, was er kann und wobei er Hilfe braucht, ist bei jedem Menschen unterschiedlich.“ Danach ist entscheidend, was dein Kind noch wissen möchte.</p><p class="kb-meta">Redaktion: Farbenfrohe Lesewelt · Stand: <time datetime="2026-09-18">18. September 2026</time></p></div><div class="reading-layout"><aside class="reading-rail"><details class="reading-index" open><summary data-verlag-ui>Auf dieser Seite</summary><nav class="kb-toc" aria-label="Auf dieser Seite"><a href="#einstieg">Kurzer Einstieg</a><a href="#nachfragen">Kinderfragen</a><a href="#individuell">Keine Schubladen</a><a href="#buchgespraech">Nach dem Vorlesen</a></nav></details></aside><div class="kb-body kb-reading">
 

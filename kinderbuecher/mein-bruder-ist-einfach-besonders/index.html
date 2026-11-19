@@ -117,6 +117,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><a href="/kinderbuecher/">Kinderbücher</a><span aria-hidden="true">›</span><span aria-current="page">Mein Bruder ist einfach besonders.</span></nav><div class="kb-hero-grid book-detail"><div class="book-heading"><p class="eyebrow">Kinderbuch · Patrick Guttenberger</p><h1>Mein Bruder ist einfach besonders.</h1></div><figure class="kb-cover"><a class="zoom-link" data-zoom="Buchcover: Mein Bruder ist einfach besonders. von Patrick Guttenberger" aria-label="Bild vergrößern: Buchcover: Mein Bruder ist einfach besonders. von Patrick Guttenberger" href="/assets/kinderbuecher/mein-bruder-cover-800.webp"><img src="/assets/kinderbuecher/mein-bruder-cover-800.webp" srcset="/assets/kinderbuecher/mein-bruder-cover-400.webp 400w, /assets/kinderbuecher/mein-bruder-cover-800.webp 800w" sizes="(max-width: 820px) 260px, 425px" alt="Buchcover: Mein Bruder ist einfach besonders. von Patrick Guttenberger" width="800" height="800" loading="eager" decoding="async" fetchpriority="high"><span class="zoom-sign" aria-hidden="true" data-verlag-ui>+</span></a></figure><div class="book-introduction"><p class="lead">Eine illustrierte Geschichte über zwei Bärenbrüder, Trisomie 21 und das Zusammenleben mit unterschiedlichen Stärken und Bedürfnissen.</p><p>Illustrationen von Larissa Gurido</p><div class="kb-actions"><a href="#blick-ins-buch" class="btn btn-primary">Blick ins Buch</a><a class="btn btn-ghost" href="https://www.amazon.de/dp/B09RCFDRXP" rel="noopener">Das Buch auf Amazon ansehen</a></div><p class="small muted">Unsere Vorstellung basiert auf der überarbeiteten Buchfassung 2026.</p></div></div><div class="kb-body">
 <section><h2>Worum geht es?</h2><p>Balthasar stellt seine Familie vor: Mama, Papa und seinen kleinen Bruder Ben. Ben liebt Hüte und Mützen, geht gern in die Waldschule und möchte einmal Koch werden. Ben hat Trisomie 21, auch Down-Syndrom genannt. Das gehört zu ihm – ebenso wie seine eigenen Wünsche, Vorlieben und Gefühle.</p><p>Die Brüder teilen ein Zimmer, erleben schöne und schwierige Tage und lernen, was der andere braucht. Manchmal hilft Balthasar Ben. Manchmal ist Ben derjenige, der aufmerksam bemerkt, dass sein Bruder Unterstützung braucht.</p></section>

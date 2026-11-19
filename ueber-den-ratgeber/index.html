@@ -156,6 +156,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
 
   <main id="content">

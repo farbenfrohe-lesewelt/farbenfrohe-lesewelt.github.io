@@ -91,6 +91,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><a href="/inklusion/">Inklusion</a><span aria-hidden="true">›</span><span aria-current="page">Jeder kann etwas – jeder braucht manchmal Hilfe</span></nav><div class="kb-intro"><h1>Jeder kann etwas – jeder braucht manchmal Hilfe</h1><p class="lead">Ein kostenloses Gesprächsblatt für zu Hause, die Kita oder die frühe Grundschule. Du kannst es gemeinsam mit einem Kind oder in einer kleinen Gruppe verwenden.</p></div><div class="kb-body">
 <section class="kb-resource-guide"><h2>So könnt ihr das Blatt verwenden</h2><p><a class="btn btn-primary" href="/assets/kinderbuecher/jeder-kann-etwas-arbeitsblatt.pdf" type="application/pdf" download>Arbeitsblatt als PDF herunterladen (A4, 55 KB)</a></p><ol><li>Nehmt euch eine ruhige gemeinsame Zeit. Jedes Kind entscheidet, was es erzählen möchte.</li><li>Lest die Fragen vor. Das Kind kann malen, erzählen, zeigen oder schreiben. Erwachsene können seine Worte auf Wunsch notieren.</li><li>Wählt eine Alltagssituation aus: Welche Hilfe wäre dort willkommen? Fragt nach, statt es für jemanden festzulegen.</li></ol><p>Das Blatt ist kein Test. Vergleicht keine Leistungen und fordert keine Auskunft über Diagnosen. Ein Feld darf frei bleiben. Auch wer gerade keine Stärke benennen möchte, gehört dazu.</p><p><strong>Drucken:</strong> Nutze die Druckfunktion deines Browsers (Strg+P, auf dem Mac ⌘+P). Wähle A4 im Hochformat, 100 % Skalierung und schalte die zusätzlichen Kopf- und Fußzeilen des Browsers aus. Gedruckt wird nur das Arbeitsblatt.</p></section>

@@ -126,6 +126,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><a href="/inklusion/">Inklusion</a><span aria-hidden="true">›</span><span aria-current="page">Behinderung kindgerecht erklären: Was kann ich sagen?</span></nav><div class="kb-intro"><h1>Behinderung kindgerecht erklären: Was kann ich sagen?</h1><p class="lead">Antworte auf das, was dein Kind tatsächlich fragt, mit kurzen und sachlichen Worten. Zum Beispiel: „Der Rollstuhl hilft ihr, sich fortzubewegen.“ Lass Raum für Nachfragen und vermeide Vermutungen über einen fremden Menschen. Erkläre auch, was die Umgebung leichter machen könnte.</p><p class="kb-meta">Redaktion: Farbenfrohe Lesewelt · Stand: <time datetime="2026-09-18">18. September 2026</time></p></div><div class="reading-layout"><aside class="reading-rail"><details class="reading-index" open><summary data-verlag-ui>Auf dieser Seite</summary><nav class="kb-toc" aria-label="Auf dieser Seite"><a href="#worte">Einfache Worte</a><a href="#beispiele">Alltagssituationen</a><a href="#grenzen">Grenzen beachten</a><a href="#ausprobieren">Gemeinsam nachdenken</a></nav></details></aside><div class="kb-body kb-reading">
 

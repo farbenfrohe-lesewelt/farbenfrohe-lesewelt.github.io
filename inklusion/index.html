@@ -85,6 +85,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><span aria-current="page">Mit Kindern über Unterschiede und Zugehörigkeit sprechen</span></nav><div class="inclusion-opening"><div class="kb-intro"><h1>Mit Kindern über Unterschiede und Zugehörigkeit sprechen</h1><p class="lead">Kinder fragen nach, wenn ihnen etwas auffällt. Hier findest du Formulierungsideen, mit denen du sachlich antworten, gemeinsam nachdenken und die Wünsche anderer Menschen im Blick behalten kannst.</p><nav class="topic-jumps" aria-label="Gesprächsthemen und Material"><a href="#thema-behinderung">Behinderung</a><a href="#thema-down-syndrom">Down-Syndrom</a><a href="#thema-inklusion">Inklusion</a><a href="#arbeitsblatt">Arbeitsblatt</a></nav></div><figure data-verlag-ui><img height="640" width="640" src="/assets/kinderbuecher/waldschule-640.webp" alt="Ben und die anderen Tierkinder in der Waldschule." loading="eager"><figcaption>Aus »Mein Bruder ist einfach besonders.« · Illustration von Larissa Gurido</figcaption></figure></div><div class="kb-body">
 <section><h2>Welches Gespräch steht gerade an?</h2><div class="grid grid-3"><article class="card" id="thema-behinderung"><h3><a href="/inklusion/behinderung-kindern-erklaeren/">Behinderung kindgerecht erklären</a></h3><p>Ruhige Antworten auf Kinderfragen über Behinderung, Hilfsmittel und Unterschiede.</p></article><article class="card" id="thema-down-syndrom"><h3><a href="/inklusion/down-syndrom-kindern-erklaeren/">Down-Syndrom Kindern erklären</a></h3><p>Trisomie 21 verständlich benennen, ohne einen Menschen auf seine Diagnose zu reduzieren.</p></article><article class="card" id="thema-inklusion"><h3><a href="/inklusion/inklusion-kindern-erklaeren/">Inklusion Kindern erklären</a></h3><p>Mit Beispielen aus Spiel, Kita und Schule zeigen, wie alle mitmachen und mitentscheiden können.</p></article></div></section>

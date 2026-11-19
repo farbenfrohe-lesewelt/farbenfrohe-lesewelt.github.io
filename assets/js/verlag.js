@@ -12,8 +12,6 @@
     if (restoreFocus) toggle.focus();
   }
   if (toggle) {
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!menuOpen())));
     compact.addEventListener('change', () => closeMenu(false));
   }
   document.addEventListener('click', event => {

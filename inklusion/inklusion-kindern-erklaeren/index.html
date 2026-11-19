@@ -126,6 +126,15 @@
         </nav>
       </div>
     </div>
+    <script>
+      (() => {
+        const button = document.currentScript.parentElement.querySelector('.mast-toggle');
+        button.addEventListener('click', () => {
+          button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+        });
+        button.hidden = false;
+      })();
+    </script>
   </header>
   <main id="content"><div class="container kb-container"><nav class="kb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Startseite</a><span aria-hidden="true">›</span><a href="/inklusion/">Inklusion</a><span aria-hidden="true">›</span><span aria-current="page">Inklusion Kindern erklären: Alle sollen mitmachen können</span></nav><div class="kb-intro"><h1>Inklusion Kindern erklären: Alle sollen mitmachen können</h1><p class="lead">Eine einfache Erklärung lautet: „Alle gehören dazu. Wir gestalten unser Spiel und unseren Alltag so, dass alle mitmachen und mitentscheiden können.“ Inklusion heißt also auch, Regeln, Räume oder Material zu verändern, wenn sie jemanden ausschließen.</p><p class="kb-meta">Redaktion: Farbenfrohe Lesewelt · Stand: <time datetime="2026-09-18">18. September 2026</time></p></div><div class="reading-layout"><aside class="reading-rail"><details class="reading-index" open><summary data-verlag-ui>Auf dieser Seite</summary><nav class="kb-toc" aria-label="Auf dieser Seite"><a href="#beispiel">Ein Beispiel</a><a href="#fair">Ist Hilfe fair?</a><a href="#mitbestimmen">Selbst bestimmen</a><a href="#spiel">Eine Aktivität</a></nav></details></aside><div class="kb-body kb-reading">
 
