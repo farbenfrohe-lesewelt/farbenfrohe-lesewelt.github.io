@@ -126,6 +126,7 @@
 .flw .kb-gallery figcaption {color:var(--muted);padding-top:10px}
 .flw .zoom-link {position:relative;display:block;cursor:zoom-in;width:fit-content;max-width:100%}
 .flw .zoom-link img {display:block}
+.flw .kb-gallery .zoom-link {display:block;width:100%;aspect-ratio:1}
 .zoom-sign {position:absolute;right:9px;bottom:9px;background:var(--surface);color:var(--accent-strong);border:1px solid var(--border);border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font:600 21px/1 var(--font-sans)}
 .art-dialog {width:min(980px,96vw);max-height:94dvh;margin:auto;padding:0;border:0;border-radius:10px;background:var(--canvas);color:var(--text)}
 .art-dialog::backdrop {background:#13251ee0}
