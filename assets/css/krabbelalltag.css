@@ -1,0 +1,102 @@
+/* Ergänzungen für die beiden Krabbelalltag-Artikel im Verlagslayout. */
+.krabbel-guide .skip:focus { z-index: 10002; }
+.krabbel-guide #content,
+.krabbel-guide :is(section[id], span[id], h2[id]) { scroll-margin-top: 6rem; }
+.krabbel-guide .kg-start {
+  max-width: 70ch;
+  margin-block: 1rem;
+  border-left: 3px solid var(--accent);
+  padding: .75rem 1.15rem;
+  background: var(--surface-trust);
+}
+.krabbel-guide .kg-start p { margin: .3rem 0 0; }
+.krabbel-guide .kg-cards,
+.krabbel-guide .kg-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+.krabbel-guide #loesungen .kg-cards { grid-template-columns: 1fr; }
+.krabbel-guide .kg-plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.krabbel-guide .kg-card,
+.krabbel-guide .kg-resource {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem;
+  background: var(--surface);
+}
+.krabbel-guide .kg-card h3 { margin: 0 0 .55rem; }
+.krabbel-guide .kg-card p:last-child { margin-bottom: 0; }
+.krabbel-guide .kg-list { padding-left: 1.5rem; }
+.krabbel-guide .kg-list li { margin-block: .55rem; }
+.krabbel-guide .kg-resource legend { padding-inline: .4rem; color: var(--accent-strong); font-weight: 700; }
+.krabbel-guide .kg-field { margin: .9rem 0; }
+.krabbel-guide .kg-field label { display: block; font-weight: 650; line-height: 1.4; }
+.krabbel-guide .kg-hint,
+.krabbel-guide .kg-note { color: var(--muted); font-size: .94rem; }
+.krabbel-guide .kg-hint { margin: .3rem 0 .5rem; }
+.krabbel-guide textarea {
+  display: block;
+  width: 100%;
+  min-height: 4.5rem;
+  margin-top: .4rem;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  padding: .65rem;
+  color: var(--text);
+  background: white;
+  font: inherit;
+  line-height: 1.5;
+  resize: vertical;
+}
+.krabbel-guide .kg-responsibility { max-width: 48rem; }
+.krabbel-guide .kg-print-answer { display: none; }
+.krabbel-guide .kg-print-source { font-size: .8rem; overflow-wrap: anywhere; }
+.krabbel-guide .kg-anchor { display: block; }
+.krabbel-guide button[hidden] { display: none; }
+@media screen and (max-width: 700px) {
+  .krabbel-guide .kg-cards,
+  .krabbel-guide .kg-plan-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .krabbel-guide.kg-has-plan { background: white; color: black; font: 9pt/1.3 Arial, sans-serif; }
+  .kg-has-plan > :not(main),
+  .kg-has-plan main > :not(.reading-layout),
+  .kg-has-plan .reading-layout > :not(.reading-sections),
+  .kg-has-plan .reading-sections > :not(.kg-plan),
+  .kg-has-plan .kg-screen-only,
+  .kg-has-plan textarea { display: none !important; }
+  .kg-has-plan .reading-sections > .kg-plan { border: 0; padding: 0; }
+  .kg-has-plan .kg-plan h2 { max-width: none; margin: 0 0 3mm; font-size: 16pt; }
+  .kg-has-plan .kg-plan h3 { margin: 3mm 0; font-size: 11pt; }
+  .kg-has-plan .kg-plan p { max-width: none; margin: 2mm 0; line-height: 1.3; }
+  .kg-has-plan .kg-plan-grid { display: block; margin: 3mm 0; }
+  .kg-has-plan .kg-resource {
+    margin: 0 1mm 4mm;
+    border: 1px solid #555;
+    border-radius: 0;
+    padding: 3mm;
+    background: white;
+    break-inside: avoid;
+  }
+  .kg-has-plan .kg-resource:nth-child(3) { break-before: page; }
+  .kg-has-plan .kg-resource legend { font-size: 12pt; color: #000; }
+  .kg-has-plan .kg-field { margin: 2mm 0; break-inside: avoid; }
+  .kg-has-plan .kg-field label { line-height: 1.2; }
+  .kg-has-plan .kg-hint { font-size: 8pt; color: #333; }
+  .kg-has-plan .kg-print-answer {
+    display: block;
+    min-height: 7mm;
+    padding: 1mm 0;
+    border-bottom: 1px solid #999;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+  .kg-has-plan .kg-responsibility { max-width: none; break-inside: avoid; }
+  .kg-has-plan .kg-print-source { font-size: 7pt; color: #333; }
+}
