@@ -223,7 +223,7 @@ Dieses Material bietet alltagsnahe Orientierung für Familien mit Baby und Katze
 
 ## 7. Ansprechpartner-Regel
 
-Andrea Blum ist ein Pseudonym und wird nicht als Ansprechpartnerin angeboten.
+Presse- und sonstige Anfragen werden über den Verlag koordiniert.
 
 Alle Kontakt-, Kooperations-, Material- und Presseanfragen laufen über:
 

@@ -4,7 +4,7 @@
 
 Buch: Baby und Katze sicher zusammenführen  
 Untertitel: Der Praxis-Ratgeber für Eltern: Stress vermeiden, Kratzen vorbeugen, Hygiene & Alltag sicher klären – von Schwangerschaft bis Kleinkind  
-Autorin: Andrea Blum, Pseudonym  
+Autorin: Andrea Blum  
 Imprint: Farbenfrohe Lesewelt Verlag  
 Ansprechpartner nach außen: Farbenfrohe Lesewelt Verlag / Herausgeber Patrick Guttenberger
 
@@ -59,7 +59,7 @@ Das Buch verkauft keine lose Tippsammlung, sondern ein Alltagssystem:
 
 ## Autorinnen-/Persona-Regel
 
-Andrea Blum ist ein Pseudonym. Keine Interviews, keine Lesungen, keine direkten Anfragen an die Autorin anbieten. Keine Expertinnenpose. Der Verlag/Herausgeber ist Ansprechpartner.
+Keine Interviews, keine Lesungen, keine direkten Anfragen an die Autorin anbieten. Keine Expertinnenpose. Der Verlag/Herausgeber ist Ansprechpartner.
 
 ## Ton
 

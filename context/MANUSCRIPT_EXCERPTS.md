@@ -570,7 +570,7 @@ Farbenfrohe Lesewelt Verlag
 Herausgeber: Patrick Guttenberger  
 E-Mail: farbenfrohe-lesewelt@web.de
 
-Andrea Blum veröffentlicht unter Pseudonym durch Farbenfrohe Lesewelt Verlag und wird nicht als Kontaktperson, Interviewpartnerin oder Beraterin angeboten.
+Die Veröffentlichung erfolgt im Farbenfrohe Lesewelt Verlag. Ansprechpartner für Presse- und sonstige Anfragen ist der Verlag.
 
 ## 14. Codex-Arbeitsregel
 
